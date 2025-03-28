@@ -1,3 +1,7 @@
+## Work plan
+
+1. Implement a CSS style based on Vivliostyle template (Theme) https://vivliostyle.github.io/themes/spec.html
+
 ## Discussion
 
 https://github.com/orgs/semanticClimate/discussions/5
