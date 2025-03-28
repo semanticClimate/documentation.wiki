@@ -1,6 +1,9 @@
 ## Work plan
 
 1. Implement a CSS style based on Vivliostyle template (Theme) https://vivliostyle.github.io/themes/spec.html
+1. Copy a Vivliostyle Theme
+1. Document this part (getting and starting a theme)
+1. Make a plan about what to implement in the theme and decide on an example fo what we want it to look like
 
 ## Discussion
 
