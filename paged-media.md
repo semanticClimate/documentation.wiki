@@ -26,16 +26,18 @@ IPCC #semanticClimate HTML source with ids - to be confirmed - Possibly this fil
 ## Tasks
 
 1. Recreate Simon workflow: https://github.com/semanticClimate/glossary-demo
-2. Define the project
-2. GraphViz of workflow from IPCC website to publication
-3. Document the process: As step by step process - as it is done; Add review and testing 
-3. Table of contents (ToC) generation: Vivliostyle support ToC function could generate a ToC from the H4s - https://docs.vivliostyle.org/#/vivliostyle-cli#creating-a-table-of-contents
-2. Publication manifest creation
-3. CSS Page Media CSS style: Create new from scratch using Vivliostyle Template guidelines - where possible
-4. IPCC #semanticClimate HTML: Additional HTML tags to work with CSS Paged Media
-5. How to integrate other content rather that only IPCC web glossary: Manual edits; Auomatic markup (dictionaries; Wikidata and Wikipedia)
-6. How to manage translations: Mltilingual inline; Complete publication translation and typesetting R-L, Vertical.
-7. Making Academic Deposits: Data (as: Code, source, or as supporting material) and publication
+1. Describe what it does and shat it is made of 
+1. Architectural diagram
+1. GraphViz of workflow from IPCC website to publication
+1. Define the project
+1. Document the process: As step by step process - as it is done; Add review and testing 
+1. Table of contents (ToC) generation: Vivliostyle support ToC function could generate a ToC from the H4s - https://docs.vivliostyle.org/#/vivliostyle-cli#creating-a-table-of-contents
+1. Publication manifest creation
+1. CSS Page Media CSS style: Create new from scratch using Vivliostyle Template guidelines - where possible
+1. IPCC #semanticClimate HTML: Additional HTML tags to work with CSS Paged Media
+1. How to integrate other content rather that only IPCC web glossary: Manual edits; Auomatic markup (dictionaries; Wikidata and Wikipedia)
+1. How to manage translations: Mltilingual inline; Complete publication translation and typesetting R-L, Vertical.
+1. Making Academic Deposits: Data (as: Code, source, or as supporting material) and publication
 
 ## Links
 
